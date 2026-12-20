@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hello world, I'm JonMartinez215 🌿
 
-<!--
-**JonMartinez215/JonMartinez215** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · Python & SQL
 
-Here are some ideas to get you started:
+I'm a platform engineer. Small tools, big plans. Writing from Denver USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+
+- `Swift`
+- `Go`
+- `Ruby`
+- `Kotlin`
+- `Dart`
+- `C#`
+
+## Quick intro
+
+- 🌱 Learning Finnish and Russian
+- 🎯 Interested in APIs and web performance
+- 🔭 Currently building a tiny web service
+- 💬 Ask me about distributed systems
+
+## Languages
+
+- Native Indonesian, fluent Lithuanian
+
+_Have a good one!_
